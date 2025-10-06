@@ -250,7 +250,7 @@ static inline bool sched_assist_scene(unsigned int scene)
 		case SA_LAUNCH:
 			return sysctl_sched_assist_scene & SA_LAUNCH;
 		case SA_SLIDE:
-			return sysctl_slide_boost_enabled;
+			return sysctl_input_boost_enabled;
 		case SA_INPUT:
 			return sysctl_input_boost_enabled;
 		case SA_CAMERA:
